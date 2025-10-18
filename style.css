@@ -1,0 +1,81 @@
+body {
+  font-family: Arial, sans-serif;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background: linear-gradient(to bottom right, #6aa0f8, #b69cff);
+  min-height: 100vh;
+  padding-top: 50px;
+  margin: 0;
+}
+
+/* Form */
+form {
+  background: white;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  width: 300px;
+  text-align: center;
+}
+
+input {
+  width: 100%;
+  padding: 10px;
+  border: 2px solid #ccc;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+input:focus {
+  border-color: #4a7ff5;
+  outline: none;
+}
+
+button {
+  margin-top: 10px;
+  padding: 10px 20px;
+  background: #1a4fd0;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #4e8af8;
+}
+
+/* Pesan error */
+#errorMessage {
+  color: red;
+  font-size: 12px;
+  display: block;
+  margin-top: 5px;
+}
+
+/* List */
+#daftar {
+  list-style: none;
+  padding: 0;
+  margin-top: 20px;
+  width: 300px;
+}
+
+#daftar li {
+  background: white;
+  color: #333;
+  padding: 10px;
+  border-radius: 10px;
+  margin-bottom: 8px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+/* Validasi visual */
+.invalid {
+  border-color: red !important;
+}
+
+.valid {
+  border-color: green !important;
+}
